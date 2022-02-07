@@ -38,6 +38,7 @@
 - Incompatible plugins are flagged
 - Equivalent Capacitor plugins are identified and replaced
 - Unrequired plugins are removed
+
 ![Video of migrating to Capacitor](https://vs-ionic.netlify.app/videos/cap-migration.gif)
 
 .

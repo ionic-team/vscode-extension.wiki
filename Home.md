@@ -41,4 +41,4 @@
 
 ![Video of migrating to Capacitor](https://vs-ionic.netlify.app/videos/cap-migration.gif)
 
-.
+Test

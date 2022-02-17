@@ -1,3 +1,12 @@
+### Version 0.0.10
+- When building/syncing show percentage (eg Building 65%)
+- When building Will perform npm install if no node_modules folder present
+- Ionic ClI comands are prefixed with npx to ensure that the local cli is used before global
+- Scoped packages are placed in a subfolder. Eg @capacitor, @ionic etc
+- Packages are sorted alphabetically
+- Fix for preview of app in Editor (2 panes opened)
+- Add phone layout to web preview with button for app restart
+
 ### Version 0.0.9
 - Preview app in VS Code Editor added as an option
 - Option to install new packages

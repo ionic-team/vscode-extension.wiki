@@ -1,3 +1,11 @@
+### Version 1.0.0 / 0.0.12
+- Validation is now done on bundle identifiers, build numbers and version numbers
+
+### Version 0.0.11
+- For install/uninstall/update write to output instead of a window that requires closing
+- First run for web now shows the preview tab
+- Performance improved by caching capacitor project and outdated packages
+
 ### Version 0.0.10
 - When building/syncing show percentage (eg Building 65%)
 - When building Will perform npm install if no node_modules folder present

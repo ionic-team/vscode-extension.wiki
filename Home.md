@@ -48,7 +48,7 @@ This extension for Visual Studio Code features:
 - Find the package to upgrade from the `Packages` section
 - Click the `...` icon on the right
 - Choose the version from the selection of released versions
-![Video of upgrading packages](https://vs-ionic.netlify.app/videos/upgrade-packages.gif)
+![Video of upgrading packages](https://user-images.githubusercontent.com/84595830/159510720-e5af0233-064f-4016-91e7-70d5541bfae0.gif)
 
 ## Capacitor Migration
 - Migrate a Cordova project to Capacitor
@@ -63,7 +63,7 @@ By opening the `Configuration` item you can set native projects settings:
 - Change Display Name, Version Number and Build Number. 
 - A change in settings will be applied to both the iOS and Android project.
 - Handles when the iOS and Android settings are deliberately different from each other.
-- [Video of Changing Native Project Settings](https://vs-ionic.netlify.app/videos/change-native-config.gif)
+- [Video of Changing Native Project Settings](https://user-images.githubusercontent.com/84595830/159510925-6b989ac4-0ce9-445e-a578-b83b5c4be38f.gif)
 
 ## Angular Migrations
 - Open the `Packages` section and find `@angular`
@@ -71,14 +71,17 @@ By opening the `Configuration` item you can set native projects settings:
 - Choose an `Upgrade` option of either the next or latest version
 - `ng update` will be used to update your Angular dependencies and perform automated code migrations
 - Follow up with manual steps documented at [update.angular.io](https://update.angular.io/)
-- [Video of Angular Migration](https://vs-ionic.netlify.app/videos/angular-migration.mp4)
+- [Video of Angular Migration](https://user-images.githubusercontent.com/84595830/159511018-f9ba0c20-d407-4a5b-b8a4-32cf6296f143.mp4)
+
+
+
 
 ## Ionic Angular Toolkit Migration
 Performs migrations related to upgrading to v6+ of `@ionic/angular-toolkit`:
 - Adds `ionic/cordova-builders` to Cordova projects using `@ionic/angular-toolkit` version 6+
 - Removes `ionic/cordova-builders` from Capacitor projects (usually migrated from Cordova)
 - Removes `ionic-cordova-build` and  `ionic-cordova-serve` sections in `angular.json` in Capacitor Projects
-- [Video of Angular Toolkit Migration](https://vs-ionic.netlify.app/videos/angular-toolkit-migrate.gif)
+- [Video of Angular Toolkit Migration](https://user-images.githubusercontent.com/84595830/159511121-6db2eb5f-7663-42b3-af9a-9e90d8040ccb.gif)
 
 ## Splash Screen and Icons
 A splash screen and icon image can be set:

@@ -97,7 +97,7 @@ Detects errors in `swift`, `java`, `typescript`, `eslint`, `jasmine` and `jest` 
 Detects a Nx workspace and provides a Nx Project selector for `apps`. When an Nx project is selected menu options will reflect what the project is capable of (eg running a native iOS or Android app). The `scripts` section will also include the common Nx commands for `build`, `test`, `lint` and `e2e`.
 
 Note: The extension only provides support for node package upgrades at the root of your Nx workspace.
-- [Video of Nx Workspace](https://vs-ionic.netlify.app/videos/nx-workspace.mp4)
+- [Video of Nx Workspace](https://user-images.githubusercontent.com/84595830/159509969-70a0c5ed-aebd-4d9d-9691-426675be93f6.mp4)
 
 ## Submit Feedback
 [File an issue](https://github.com/ionic-team/vscode-extension/issues) to provide feedback on bugs and feature requests.

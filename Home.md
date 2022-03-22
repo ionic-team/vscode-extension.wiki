@@ -19,24 +19,24 @@ This extension for Visual Studio Code features:
 - Open an Empty Folder
 - Choose a starter project
 - Your project will be created ready to run
-![Video of creating a project](https://vs-ionic.netlify.app/videos/new-project.gif)
+![Video of creating a project](https://user-images.githubusercontent.com/84595830/159510276-6766a5b8-132d-4284-a3fa-cd6374d64891.gif)
 
 ## Running on Android
 - Choose `Run On Android`
 - Select the chosen emulator or connected Android device
 - Changes to source code are instantly updated in the app using Live Reload
-![Video of running on Android](https://vs-ionic.netlify.app/videos/run-on-android.gif)
+![Video of running on Android](https://user-images.githubusercontent.com/84595830/159510386-5099c8fc-6419-4808-b0d1-15d6a6e46f68.gif)
 
 ## Running on iOS
 - Choose `Run On iOS`
 - Select the chosen simulator or connected iOS device
 - Changes to source code are instantly updated in the app using Live Reload
-![Video of running on iOS](https://vs-ionic.netlify.app/videos/run-on-ios.gif)
+![Video of running on iOS](https://user-images.githubusercontent.com/84595830/159510473-f39aed81-f620-4a2d-9b11-ad7c1777e5bb.gif)
 
 ## Adding Capacitor
 - Choose `Integrate Capacitor`
 - Required packages and setup will be applied to your web application or SPA
-![Video of adding Capacitor](https://vs-ionic.netlify.app/videos/web-native.gif)
+![Video of adding Capacitor](https://user-images.githubusercontent.com/84595830/159510570-b5a151bb-2e17-42c8-8cab-bffbaa849576.gif)
 
 ## Upgrading Packages
 - Select a package from `Packages` section
